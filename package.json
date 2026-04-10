@@ -1,0 +1,35 @@
+{
+  "name": "@sarfarajey/web-utils",
+  "version": "1.0.0",
+  "description": "Browser/SSR utility belt for Astro and React projects: theme management, safe redirects, and environment detection",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "theme",
+    "dark-mode",
+    "redirect",
+    "environment",
+    "astro",
+    "react",
+    "browser",
+    "ssr"
+  ],
+  "license": "MIT",
+  "author": "sarfarajey",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sarfarajey/web-utils.git"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
